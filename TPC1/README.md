@@ -7,5 +7,3 @@ Furthermore, the ultimate goal would be to complete the maze 10 and make the dra
 
 - [x] Maze 10
 https://blockly.games/maze?lang=en&level=10&&skin=0
-
-- [x] Drawing requested by the teacher
