@@ -4,7 +4,6 @@
 <img width="86,4" height="131,9" alt="Foto2026" src="https://github.com/user-attachments/assets/56772ba2-43e9-4735-b1fa-2817da6eaa4a" />
 
 ## Summary
-## Summary
 This project consists of an application that allows the manipulation of a list of integers through a menu. The user selects an option by entering the corresponding number; the application performs the operation, displays the result, and returns to the menu until option 0 (Exit) is chosen.
 
 The application stores the current list in an internal variable, `lista_interna`, which begins as empty. Options 1 and 2 replace this list with a new one: the first generates random numbers between 1 and 100 (using `random.randint`), while the second reads numbers entered by the user. In both cases, the user specifies the desired number of elements. 
