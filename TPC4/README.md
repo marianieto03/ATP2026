@@ -13,5 +13,5 @@ Each operation is implemented as a distinct function—developed during practica
 
 To prevent errors, the application checks whether the list is empty before executing options 3 through 9; if it is, the user is notified. If an option not present in the menu is entered, an "invalid option" message is displayed. Upon exiting, the application shows a farewell message along with the list as it exists at that moment.
 
-## Results List
+## Results File
 [TPC4.py](https://github.com/user-attachments/files/36206448/TPC4.py)
